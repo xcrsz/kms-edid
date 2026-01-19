@@ -1,0 +1,16 @@
+[package]
+name = "kms-edid"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-2-Clause"
+authors = ["Vester Thacker"]
+description = "Console EDID dumper and loader.conf helper for FreeBSD/GhostBSD via libdrm"
+build = "build.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+libc = "0.2"
+
+[build-dependencies]
+cc = "1"
